@@ -1,10 +1,8 @@
 # Generate static GitHub stats SVGs (no Vercel dependency).
-# Runs daily + on manual trigger. First run after push creates profile/*.svg.
+# Runs on manual dispatch, and when this workflow or README.md is pushed to main.
 name: Update README cards
 
 on:
-  schedule:
-    - cron: "0 3 * * *" # 03:00 UTC daily
   workflow_dispatch:
   push:
     branches: [main]
